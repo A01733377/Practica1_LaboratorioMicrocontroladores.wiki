@@ -4,11 +4,15 @@ Se realizó un programa a través de un microcontrolador que permite decodificar
 Andrea
 # Material
 * Protoboard
+![](https://github.com/A01733377/Practica1_LaboratorioMicrocontroladores/blob/master/Practica1.X/Saved%20Pictures/protoboard.jpg)
 * PIC18F4550
-* 4 push buttom
-* Display de 7 segmentos
-* Resistencias
 ![](https://github.com/A01733377/Practica1_LaboratorioMicrocontroladores/blob/master/Practica1.X/Saved%20Pictures/PIC18.jpg)
+* 4 push button
+![](https://github.com/A01733377/Practica1_LaboratorioMicrocontroladores/blob/master/Practica1.X/Saved%20Pictures/push.jpg)
+* Display de 7 segmentos
+![](https://github.com/A01733377/Practica1_LaboratorioMicrocontroladores/blob/master/Practica1.X/Saved%20Pictures/display.jpg)
+* Resistencias
+![](https://github.com/A01733377/Practica1_LaboratorioMicrocontroladores/blob/master/Practica1.X/Saved%20Pictures/resistencia.jpg)
 # Desarrollo
 # Preguntas & Resultados
 1. ¿Se presentó algún problema al usar sólo 4 pines del puerto para leer cada uno de los números?  De ser así, ¿Cómo lo solucionaste?
