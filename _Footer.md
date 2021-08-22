@@ -1,0 +1,1 @@
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.adslzone.net%2Fcomo-se-hace%2Fphotoshop%2Fquitar-fondo-imagen%2F&psig=AOvVaw3DrlU8QVh7YinsaupLka5c&ust=1629678424785000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCNCK-K6vw_ICFQAAAAAdAAAAABAI)
