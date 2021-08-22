@@ -1,6 +1,5 @@
 # Descripción
 Se realizó un programa a través de un microcontrolador que permite decodificar un número de 8 bits, el cual se mostrará a través de un display de 7 segmentos.  
-Emman
 # Objetivo
 Andrea
 # Material
