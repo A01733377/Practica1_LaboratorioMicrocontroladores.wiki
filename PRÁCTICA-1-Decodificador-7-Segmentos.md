@@ -1,6 +1,7 @@
 # Descripción
 Emman
 # Objetivo
+#Se realizó un programa a través de un microcontrolador que permite decodificar un número de 8 bits, el cuál se mostrara a través de un display de 7 segmentos. 
 Andrea
 # Material
 # Desarrollo
