@@ -22,6 +22,7 @@ El objetivo de la práctica es hacer uso de las operaciones básicas con los pue
 ![](https://github.com/A01733377/Practica1_LaboratorioMicrocontroladores/blob/master/Practica1.X/Saved%20Pictures/4.png)
 # Preguntas & Resultados
 1. ¿Se presentó algún problema al usar sólo 4 pines del puerto para leer cada uno de los números?  De ser así, ¿Cómo lo solucionaste?
+R= El único conflicto que se tuvo fue buscar un método para lograr que los bits que estaban en los últimos 4 bits, se fueran a los más significativos. Esto lográndose a través del comando swap que lograr hacer este intercambio.
 2.  Menciona algún otro problema presentado y la forma de solucionarlo
 # Video Final 
 
