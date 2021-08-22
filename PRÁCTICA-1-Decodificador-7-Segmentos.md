@@ -18,6 +18,8 @@ El objetivo de la práctica es hacer uso de las operaciones básicas con los pue
 ![](https://github.com/A01733377/Practica1_LaboratorioMicrocontroladores/blob/master/Practica1.X/Saved%20Pictures/1.png)
 2. Fue poner todos los posibles casos posibles que pueden pasar y sobre todo de que todos los casos vayan a ser reflejados con un resultado visible en el display.
 ![](https://github.com/A01733377/Practica1_LaboratorioMicrocontroladores/blob/master/Practica1.X/Saved%20Pictures/2.png)
+3. Mandar los diferentes casos que podíamos obtener a la salida del display con el código en binario de lo que queríamos que mostrará por cada caso.
+![](https://github.com/A01733377/Practica1_LaboratorioMicrocontroladores/blob/master/Practica1.X/Saved%20Pictures/4.png)
 # Preguntas & Resultados
 1. ¿Se presentó algún problema al usar sólo 4 pines del puerto para leer cada uno de los números?  De ser así, ¿Cómo lo solucionaste?
 2.  Menciona algún otro problema presentado y la forma de solucionarlo
