@@ -20,6 +20,8 @@ El objetivo de la práctica es hacer uso de las operaciones básicas con los pue
 ![](https://github.com/A01733377/Practica1_LaboratorioMicrocontroladores/blob/master/Practica1.X/Saved%20Pictures/2.png)
 3. Mandar los diferentes casos que podíamos obtener a la salida del display con el código en binario de lo que queríamos que mostrará por cada caso.
 ![](https://github.com/A01733377/Practica1_LaboratorioMicrocontroladores/blob/master/Practica1.X/Saved%20Pictures/4.png)
+4. Después de realizar el código lo que se hizo fue realizar la simulación para corroborar que nuestro programa hacia lo que le habíamos indicado.
+![](https://github.com/A01733377/Practica1_LaboratorioMicrocontroladores/blob/master/Practica1.X/Saved%20Pictures/1234.jpeg)
 # Preguntas & Resultados
 1. ¿Se presentó algún problema al usar sólo 4 pines del puerto para leer cada uno de los números?  De ser así, ¿Cómo lo solucionaste?
 R= El único conflicto que se tuvo fue buscar un método para lograr que los bits que estaban en los últimos 4 bits, se fueran a los más significativos. Esto lográndose a través del comando swap que lograr hacer este intercambio.
