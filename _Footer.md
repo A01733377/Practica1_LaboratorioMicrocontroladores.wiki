@@ -1,1 +1,1 @@
-![](https://drive.google.com/file/d/11s8ShPklCneoO6RM6iep6bz8xn73cBCV/view?usp=sharing)
+![](https://github.com/A01733377/Practica1_LaboratorioMicrocontroladores/blob/master/Practica1.X/Saved%20Pictures/tumblr_oq32z8Prbl1ractgjo1_400.jpg)![](https://drive.google.com/file/d/11s8ShPklCneoO6RM6iep6bz8xn73cBCV/view?usp=sharing)
