@@ -19,7 +19,7 @@ El objetivo de la práctica es hacer uso de las operaciones básicas con los pue
 ![](https://github.com/A01733377/Practica1_LaboratorioMicrocontroladores/blob/master/Practica1.X/Saved%20Pictures/2.png)
 3. Mandar los diferentes casos que podíamos obtener a la salida del display con el código en binario de lo que queríamos que mostrará el display en cada caso.
 ![](https://github.com/A01733377/Practica1_LaboratorioMicrocontroladores/blob/master/Practica1.X/Saved%20Pictures/4.png)
-4. Después de realizar el código lo que se hizo fue realizar la simulación en Proteus para corroborar que nuestro programa hacia lo que le habíamos indicado. En la imagen de abajo se puede observar la "n" la cual fue nuestro signo para mostrar un resultado fuera del rango ya que el máximo numero a sumar es 15 o F en hexadecimal.
+4. Después de realizar el código lo que se hizo fue la simulación en Proteus para corroborar que nuestro programa hacia lo que le habíamos indicado. En la imagen de abajo se puede observar la "n" la cual fue nuestro signo para mostrar un resultado fuera del rango ya que el máximo numero a sumar es 15 o F en hexadecimal.
 ![](https://github.com/A01733377/Practica1_LaboratorioMicrocontroladores/blob/master/Practica1.X/Saved%20Pictures/1234.jpeg)
 5. En la siguiente imagen se muestra la "A", es el resultado de la suma de dos números (cinco y cinco) representados de manera binaria mediante la entrada en el Puerto B.
 ![](https://github.com/A01733377/Practica1_LaboratorioMicrocontroladores/blob/master/Practica1.X/Saved%20Pictures/A.png?raw=true)
