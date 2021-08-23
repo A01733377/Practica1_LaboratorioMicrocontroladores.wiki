@@ -15,16 +15,17 @@ El objetivo de la práctica es hacer uso de las operaciones básicas con los pue
 # Desarrollo
 1. Lo primero a realizar fue determinar las entradas y salidas del programa, que en este caso utilizamos al Puerto B como entrada y al Puerto D como salida.
 ![](https://github.com/A01733377/Practica1_LaboratorioMicrocontroladores/blob/master/Practica1.X/Saved%20Pictures/1.png)
-2. Después realizamos todos los casos posibles que pueden pasar, tanto el número como el resultado de la suma de manera hexadecimal, igualmente se comentó cada linea de código como se muestra en la siguiente imagen.
+2. Después realizamos todos los casos posibles que pueden pasar, tanto el número como el resultado de la suma de manera hexadecimal, igualmente se comentó cada línea de código como se muestra en la siguiente imagen.
 ![](https://github.com/A01733377/Practica1_LaboratorioMicrocontroladores/blob/master/Practica1.X/Saved%20Pictures/2.png)
 3. Mandar los diferentes casos que podíamos obtener a la salida del display con el código en binario de lo que queríamos que mostrará el display en cada caso.
 ![](https://github.com/A01733377/Practica1_LaboratorioMicrocontroladores/blob/master/Practica1.X/Saved%20Pictures/4.png)
 4. Después de realizar el código lo que se hizo fue realizar la simulación para corroborar que nuestro programa hacia lo que le habíamos indicado. En la imagen de abajo se puede observar la "n" la cual fue nuestro signo para mostrar un resultado fuera del rango ya que el máximo numero a sumar es 15 o F en hexadecimal.
 ![](https://github.com/A01733377/Practica1_LaboratorioMicrocontroladores/blob/master/Practica1.X/Saved%20Pictures/1234.jpeg)
 5. En la siguiente imagen se muestra la "A", es el resultado de la suma de dos números (cinco y cinco) representados de manera binaria mediante la entrada en el Puerto B.
+![](https://github.com/A01733377/Practica1_LaboratorioMicrocontroladores/blob/master/Practica1.X/Saved%20Pictures/A.png?raw=true)
 # Preguntas & Resultados
 1. ¿Se presentó algún problema al usar sólo 4 pines del puerto para leer cada uno de los números?  De ser así, ¿Cómo lo solucionaste?
-R= El único conflicto que se tuvo fue buscar un método para lograr que los bits que estaban en los últimos 4 bits, se fueran a los más significativos. Esto lográndose a través del comando swap que lograr hacer este intercambio.
+R = El único conflicto que se tuvo fue buscar un método para lograr que los bits que estaban en los últimos 4 bits, se fueran a los más significativos. Esto se logro a través del comando swap que logra hacer este intercambio.
 2.  Menciona algún otro problema presentado y la forma de solucionarlo
-# Video Final 
+R = También encontramos una manera mas fácil de representar el resultado de cada caso, al principio lo estábamos haciendo con los comandos de BSF y BCF, pero para ahorrar líneas de código descubrimos que es mucho mas rápido usar el comando "MOVLW 00111111B", con esa línea de código se muestra la salida en el display en este caso es el "0".
 
