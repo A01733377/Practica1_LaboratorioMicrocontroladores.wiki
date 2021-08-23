@@ -25,7 +25,7 @@ El objetivo de la práctica es hacer uso de las operaciones básicas con los pue
 ![](https://github.com/A01733377/Practica1_LaboratorioMicrocontroladores/blob/master/Practica1.X/Saved%20Pictures/A.png?raw=true)
 # Preguntas & Resultados
 1. ¿Se presentó algún problema al usar sólo 4 pines del puerto para leer cada uno de los números?  De ser así, ¿Cómo lo solucionaste?
-R = El único conflicto que se tuvo fue buscar un método para lograr que los bits que estaban en los últimos 4 bits, se fueran a los más significativos. Esto se logro a través del comando swap que logra hacer este intercambio.
+R = El único conflicto que se tuvo fue buscar un método para lograr que los bits que estaban en los 4 bits más significativos, se fueran a los menos significativos. Esto se logro a través del comando swap que logra hacer este intercambio.
 2.  Menciona algún otro problema presentado y la forma de solucionarlo
 R = También encontramos una manera mas fácil de representar el resultado de cada caso, al principio lo estábamos haciendo con los comandos de BSF y BCF, pero para ahorrar líneas de código descubrimos que es mucho mas rápido usar el comando "MOVLW 00111111B", con esa línea de código se muestra la salida en el display en este caso es el "0".
 # Video Final
