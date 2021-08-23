@@ -1,8 +1,7 @@
 # Descripción
 Se realizó un programa a través de un microcontrolador que permite decodificar un número de 8 bits, el cual se mostrará a través de un display de 7 segmentos.  
 # Objetivo
-El objetivo de la práctica es hacer uso de las operaciones básicas con los puertos de E/S, siendo la operación de la suma la principal a destacar en este entorno, también como el uso de operaciones que están orientadas a bit, además de entender más en concreto cómo funciona el lenguaje ensamblador.
-# Material
+El objetivo de la práctica es hacer uso de las operaciones básicas con los puertos de E/S, siendo la operación de la suma la principal a destacar en este entorno el resultado de la suma este se deberá mostrar de manera hexadecimal, también como el uso de operaciones que están orientadas a bit, además de entender más en concreto cómo funciona el lenguaje ensamblador. 
 * Protoboard
 ![](https://github.com/A01733377/Practica1_LaboratorioMicrocontroladores/blob/master/Practica1.X/Saved%20Pictures/protoboard.jpg)
 * PIC18F4550
@@ -14,15 +13,16 @@ El objetivo de la práctica es hacer uso de las operaciones básicas con los pue
 * Resistencias
 ![](https://github.com/A01733377/Practica1_LaboratorioMicrocontroladores/blob/master/Practica1.X/Saved%20Pictures/resistencia.jpg)
 # Desarrollo
-1. Lo primero a realizar fue determinar las entradas y salidas del programa, que en este caso eran dos de entrada y dos de salida.
+1. Lo primero a realizar fue determinar las entradas y salidas del programa, que en este caso utilizamos al Puerto B como entrada y al Puerto D como salida.
 ![](https://github.com/A01733377/Practica1_LaboratorioMicrocontroladores/blob/master/Practica1.X/Saved%20Pictures/1.png)
-2. Fue poner todos los posibles casos posibles que pueden pasar y sobre todo de que todos los casos vayan a ser reflejados con un resultado visible en el display.
+2. Después realizamos todos los casos posibles que pueden pasar, tanto el número en forma decimal como el resultado de la suma de manera hexadecimal, igualmente como se puede apreciar en la imagen se comentó cada linea de código. 
 ![](https://github.com/A01733377/Practica1_LaboratorioMicrocontroladores/blob/master/Practica1.X/Saved%20Pictures/2.png)
-3. Mandar los diferentes casos que podíamos obtener a la salida del display con el código en binario de lo que queríamos que mostrará por cada caso.
+3. Mandar los diferentes casos que podíamos obtener a la salida del display con el código en binario de lo que queríamos que mostrará el display en cada caso.
 ![](https://github.com/A01733377/Practica1_LaboratorioMicrocontroladores/blob/master/Practica1.X/Saved%20Pictures/4.png)
-4. Después de realizar el código lo que se hizo fue realizar la simulación para corroborar que nuestro programa hacia lo que le habíamos indicado.
+4. Después de realizar el código lo que se hizo fue realizar la simulación para corroborar que nuestro programa hacia lo que le habíamos indicado. En la imagen de abajo se puede observar la "n" la cual fue nuestro signo para mostrar un resultado fuera del rango ya que el máximo numero a sumar es 15 o F en hexadecimal.
 ![](https://github.com/A01733377/Practica1_LaboratorioMicrocontroladores/blob/master/Practica1.X/Saved%20Pictures/1234.jpeg)
 # Preguntas & Resultados
+5. En la siguiente imagen se muetra el número 
 1. ¿Se presentó algún problema al usar sólo 4 pines del puerto para leer cada uno de los números?  De ser así, ¿Cómo lo solucionaste?
 R= El único conflicto que se tuvo fue buscar un método para lograr que los bits que estaban en los últimos 4 bits, se fueran a los más significativos. Esto lográndose a través del comando swap que lograr hacer este intercambio.
 2.  Menciona algún otro problema presentado y la forma de solucionarlo
